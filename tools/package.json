@@ -1,0 +1,12 @@
+{
+  "name": "game-tools",
+  "private": true,
+  "type": "module",
+  "description": "SVG -> PNG rendering helper (resvg)",
+  "scripts": {
+    "render": "node render.js ../pelican-bicycle.svg ../pelican-bicycle.png 1400"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
